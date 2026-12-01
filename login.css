@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #4586bb;
+  color: #253846;
+  margin: 0;
+  padding: 16px;
+}
+
+main {
+  max-width: 420px;
+  margin: 24px auto;
+  padding: 24px;
+  background: rgb(52, 118, 168);
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: #c0900c;
+  color: #fff;
+  cursor: pointer;
+}
+
+.erro, .reprovado {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.aprovado {
+  color: #1e7e34;
+  font-weight: bold;
+}
+
+.mostrar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.mostrar input {
+  width: auto;
+  margin: 0;
+}
+
+button[type="submit"] {
+  width: 100%;
+}

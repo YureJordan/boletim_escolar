@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main>
+    <h1>Entrar</h1>
+
+    <form id="formLogin" novalidate>
+      <label for="usuario">Usuário</label>
+      <input type="text" id="usuario" autocomplete="username">
+
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" autocomplete="current-password">
+
+      <label class="mostrar">
+        <input type="checkbox" id="mostrarSenha" onchange="alternarSenha()">
+        Mostrar senha
+      </label>
+
+      <div class="botoes">
+        <button type="submit">ENTRAR</button>
+      </div>
+    </form>
+
+    <p id="mensagem" class="erro" role="alert"></p>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>

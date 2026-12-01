@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data e Hora</title>
+  <link rel="stylesheet" href="pagina2.css">
+</head>
+<body>
+  <main>
+    <h1>Data e Hora Atual</h1>
+
+    <p>Data: <span id="data"></span></p>
+    <p>Hora: <span id="hora"></span></p>
+
+    <a href="index.html">Voltar</a>
+  </main>
+
+  <script>
+    function atualizarDataHora() {
+      const agora = new Date();
+      document.getElementById("data").textContent = agora.toLocaleDateString("pt-BR");
+      document.getElementById("hora").textContent = agora.toLocaleTimeString("pt-BR");
+    }
+
+    atualizarDataHora();
+    setInterval(atualizarDataHora, 1000); // atualiza a cada segundo
+  </script>
+</body>
+</html>

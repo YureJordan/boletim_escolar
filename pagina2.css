@@ -1,0 +1,162 @@
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #1c2b36;
+  background: linear-gradient(135deg, #005280, #0a85c2);
+}
+
+/* ===== Cartão central ===== */
+main {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 28px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #005280;
+}
+
+p {
+  margin: 10px 0;
+}
+
+/* ===== Formulário ===== */
+label {
+  display: block;
+  margin-top: 14px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid #b8c4ce;
+  border-radius: 6px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  outline: none;
+  border-color: #0a85c2;
+  box-shadow: 0 0 0 3px rgba(10, 133, 194, 0.25);
+}
+
+/* ===== Botões ===== */
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  padding: 11px 16px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  background: #005280;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #0a85c2;
+}
+
+button:last-child:not([type="submit"]) {
+  background: #6b7a86; /* LIMPAR */
+}
+
+button:last-child:not([type="submit"]):hover {
+  background: #4f5d68;
+}
+
+button[type="submit"] {
+  width: 100%;
+}
+
+/* ===== Mostrar senha ===== */
+.mostrar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.mostrar input {
+  width: auto;
+  margin: 0;
+}
+
+/* ===== Mensagens e resultado ===== */
+.erro,
+.reprovado {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+.aprovado {
+  color: #1e7e34;
+  font-weight: bold;
+}
+
+.erro {
+  min-height: 1.2em;
+  margin-top: 16px;
+}
+
+.resultado {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #eef3f7;
+  border-left: 4px solid #005280;
+  border-radius: 6px;
+}
+
+/* ===== Links ===== */
+a {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  color: #005280;
+  font-weight: 600;
+}
+
+a:hover {
+  color: #0a85c2;
+}
+
+/* ===== Página de data e hora ===== */
+#data,
+#hora {
+  font-weight: bold;
+  color: #005280;
+}
+
+#hora {
+  font-size: 1.8rem;
+}
